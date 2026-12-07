@@ -7,3 +7,4 @@
 ## Plugins
 
 ## Themes
+- [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog)
