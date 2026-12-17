@@ -10,5 +10,6 @@
 - [Download Tools](https://github.com/IlluminaeX/download-tools)
 - [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools)
 - [Librarian Extended](https://github.com/IlluminaeX/librarian-extended)
+- [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection)
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog)
