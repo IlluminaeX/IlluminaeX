@@ -5,6 +5,8 @@
 - [Recompful Joe](https://github.com/IlluminaeX/Recompful-Joe)
 # Millennium
 ## Plugins
-
+- [Download Tools](https://github.com/IlluminaeX/download-tools)
+- [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools)
+- [Librarian Extended](https://github.com/IlluminaeX/librarian-extended)
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog)
