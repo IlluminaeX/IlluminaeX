@@ -12,5 +12,6 @@
 - [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools) - Tools for Luatools/SteaMidra inside of Steam
 - [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection) - Puts uncategorized games on the collections page
 - [Functional Steam](https://github.com/IlluminaeX/functional-steam) - Makes certain aspects of Steam function better
+- [Console Achievements](https://github.com/IlluminaeX/console-achievements) - Style your achievements with playstation/xbox style trophies
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog) - My theme for Millennium, based off a Hydra launcher theme
