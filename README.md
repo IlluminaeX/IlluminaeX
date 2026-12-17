@@ -1,15 +1,16 @@
 # Applications
-- [Moonshine](https://github.com/IlluminaeX/Moonshine)
-- [Pairadise](https://github.com/IlluminaeX/Pairadise)
-- [Sidekick](https://github.com/IlluminaeX/Sidekick)
+- [Moonshine](https://github.com/IlluminaeX/Moonshine) - AIO game streaming app built on Moonlight and Apollo (Sunshine fork)
+- [Pairadise](https://github.com/IlluminaeX/Pairadise) - Manage your bluetooth devices and keep their custom names
+- [Sidekick](https://github.com/IlluminaeX/Sidekick) - Launch (sidekick) apps when other apps open (ex. Tailscale/Radmin, DS4Win)
 # Recompilations
-- [Recompful Joe](https://github.com/IlluminaeX/Recompful-Joe)
-- [Recompful Joe 2](https://github.com/IlluminaeX/Recompful-Joe-2)
+- [Recompful Joe](https://github.com/IlluminaeX/Recompful-Joe) - Static recompilation of Viewtiful Joe (GameCube)
+- [Recompful Joe 2](https://github.com/IlluminaeX/Recompful-Joe-2) - Static recompilation of Viewtiful Joe 2 (GameCube)
 # Millennium
 ## Plugins
-- [Download Tools](https://github.com/IlluminaeX/download-tools)
-- [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools)
-- [Librarian Extended](https://github.com/IlluminaeX/librarian-extended)
-- [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection)
+- [Librarian Extended](https://github.com/IlluminaeX/librarian-extended) - Manage your Millennium settings/plugins/themes easier (install my plugins/theme via GitHub with this)
+- [Download Tools](https://github.com/IlluminaeX/download-tools) - Improvements to Steam downloads
+- [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools) - Tools for Luatools/SteaMidra inside of Steam
+- [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection) - Puts uncategorized games on the collections page
+- [Functional Steam](https://github.com/IlluminaeX/functional-steam) - Makes certain aspects of Steam function better
 ## Themes
-- [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog)
+- [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog) - My theme for Millennium, based off a Hydra launcher theme
