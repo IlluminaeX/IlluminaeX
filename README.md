@@ -13,5 +13,6 @@
 - [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection) - Puts uncategorized games on the collections page
 - [Functional Steam](https://github.com/IlluminaeX/functional-steam) - Makes certain aspects of Steam function better
 - [Console Achievements](https://github.com/IlluminaeX/console-achievements) - Style your achievements with playstation/xbox style trophies
+- [Play Time](https://github.com/IlluminaeX/play-time) port of the Decky plugin which tracks your time across all games
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog) - My theme for Millennium, based off a Hydra launcher theme
