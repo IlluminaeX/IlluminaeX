@@ -15,5 +15,6 @@
 - [Console Achievements](https://github.com/IlluminaeX/console-achievements) - Style your achievements with PlayStation/Xbox style trophies
 - [Play Time](https://github.com/IlluminaeX/play-time) - Port of the Decky plugin which tracks your time across all games
 - [Moonshine Invites](https://github.com/IlluminaeX/moonshine-invites) - Steam integration for Moonshine - lets you invite people to a specific game
+- [Game Tags](https://github.com/IlluminaeX/game-tags) - Allows you to add tags (ex. Backlog, Beaten, Playing, etc.) and sort by them
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog) - My theme for Millennium, based off a Hydra launcher theme
