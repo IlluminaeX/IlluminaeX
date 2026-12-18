@@ -12,7 +12,8 @@
 - [LuaTools Tools](https://github.com/IlluminaeX/luatools-tools) - Tools for Luatools/SteaMidra inside of Steam
 - [Uncategorized Collection](https://github.com/IlluminaeX/uncategorized-collection) - Puts uncategorized games on the collections page
 - [Functional Steam](https://github.com/IlluminaeX/functional-steam) - Makes certain aspects of Steam function better
-- [Console Achievements](https://github.com/IlluminaeX/console-achievements) - Style your achievements with playstation/xbox style trophies
-- [Play Time](https://github.com/IlluminaeX/play-time) port of the Decky plugin which tracks your time across all games
+- [Console Achievements](https://github.com/IlluminaeX/console-achievements) - Style your achievements with PlayStation/Xbox style trophies
+- [Play Time](https://github.com/IlluminaeX/play-time) - Port of the Decky plugin which tracks your time across all games
+- [Moonshine Invites](https://github.com/IlluminaeX/moonshine-invites) - Steam integration for Moonshine - lets you invite people to a specific game
 ## Themes
 - [Vintage Fog](https://github.com/IlluminaeX/Vintage-Fog) - My theme for Millennium, based off a Hydra launcher theme
